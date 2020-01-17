@@ -1,2 +1,1 @@
-# NFIQ 2 Wiki
- * [Frequently Asked Questions](faq)
+ * [Frequently Asked Questions](Frequently-Asked-Questions)
