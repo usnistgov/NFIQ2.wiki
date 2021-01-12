@@ -1,3 +1,5 @@
+## Historical FAQ (pre-2021 builds)
+
  1. How do I run `NFIQ2`?
     * The shipping versions of `NFIQ2` have several parameters. To calculate the overall NFIQ 2 value for a single image:
       ```sh
