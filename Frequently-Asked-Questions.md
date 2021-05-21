@@ -1,4 +1,4 @@
- 1. Do NFIQ 2 and NFIQ 2.1 produce the same scores?
+ 1. Do NFIQ 2.0 and NFIQ 2.1 produce the same scores?
     * **No**, they do not. Several defects were discovered and corrected in the quality feature computation code that result in changes to values between 2.0 and 2.1. These changes are _mostly_ minor and do not effect overall deployment of the quality score. As of 2.1, all scores should be consistent across all platforms. As such, the scores *currently* published in the [NFIQ 2 Report (Draft)](https://www.nist.gov/system/files/documents/2018/11/29/nfiq2_report.pdf) will not be produced by NFIQ 2.1-pre.
 
  2. Why are scores different between NFIQ 2.1-pre and NFIQ 2.1-pre.1?
